@@ -4,9 +4,6 @@ from Pages.result import DuckDuck_result
 from Test_data import data
 
 
-
-
-@pytest.mark.smoke
 def test_positive_case(get_driver, test_logger):
     test_logger.info("Starting positive search test")
 
