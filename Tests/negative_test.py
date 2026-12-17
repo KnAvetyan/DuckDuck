@@ -1,7 +1,8 @@
+import pytest
 from Pages.search import DuckDuck_Search_page
 from Pages.result import DuckDuck_result
 from Test_data import data
-import pytest
+
 
 
 

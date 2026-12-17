@@ -1,7 +1,8 @@
-import logging
+from helper import Helper
 from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
-from helper import Helper
+import logging
+
 
 
 class DuckDuck_Search_page(Helper):

@@ -1,5 +1,6 @@
-from selenium.webdriver.common.by import By
 from helper import Helper
+from selenium.webdriver.common.by import By
+
 
 
 class DuckDuck_result(Helper):
