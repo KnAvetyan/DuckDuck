@@ -1,0 +1,31 @@
+18-12-2026 ---- INFO ----- test_negative_case is started
+18-12-2026 ---- INFO ----- Starting negative search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for negative phrase - &&&
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- 0 elements are displayed
+18-12-2026 ---- INFO ----- Negative test passed: 'No results found' displayed as expected.
+18-12-2026 ---- INFO ----- test_negative_case is finished
+18-12-2026 ---- INFO ----- test_negative_case is started
+18-12-2026 ---- INFO ----- Starting negative search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for negative phrase - &&&
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- ERROR ----- Search failed for phrase '&&&': name 'EC' is not defined
+18-12-2026 ---- INFO ----- test_negative_case is finished
+18-12-2026 ---- INFO ----- test_negative_case is started
+18-12-2026 ---- INFO ----- Starting negative search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for negative phrase - &&&
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- 0 elements are displayed
+18-12-2026 ---- INFO ----- Negative test passed: 'No results found' displayed as expected.
+18-12-2026 ---- INFO ----- test_negative_case is finished
+18-12-2026 ---- INFO ----- test_negative_case is started
+18-12-2026 ---- INFO ----- Starting negative search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for negative phrase - &&&
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- 0 elements are displayed
+18-12-2026 ---- INFO ----- Negative test passed: 'No results found' displayed as expected.
+18-12-2026 ---- INFO ----- test_negative_case is finished

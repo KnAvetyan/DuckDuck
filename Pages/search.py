@@ -4,7 +4,6 @@ from selenium.webdriver.common.keys import Keys
 import logging
 
 
-
 class DuckDuck_Search_page(Helper):
 
     search_loc = (By.NAME, "q")

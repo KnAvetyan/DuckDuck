@@ -1,0 +1,33 @@
+18-12-2026 ---- INFO ----- test_positive_case is started
+18-12-2026 ---- INFO ----- Starting positive search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for phrase: python
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- Verifying positive results
+18-12-2026 ---- INFO ----- 0 elements are displayed
+18-12-2026 ---- INFO ----- test_positive_case is finished
+18-12-2026 ---- INFO ----- test_positive_case is started
+18-12-2026 ---- INFO ----- Starting positive search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for phrase: python
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- ERROR ----- Search failed for phrase 'python': name 'EC' is not defined
+18-12-2026 ---- INFO ----- test_positive_case is finished
+18-12-2026 ---- INFO ----- test_positive_case is started
+18-12-2026 ---- INFO ----- Starting positive search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for phrase: python
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- Verifying positive results
+18-12-2026 ---- INFO ----- 0 elements are displayed
+18-12-2026 ---- INFO ----- test_positive_case is finished
+18-12-2026 ---- INFO ----- test_positive_case is started
+18-12-2026 ---- INFO ----- Starting positive search test
+18-12-2026 ---- INFO ----- Opening page https://duckduckgo.com/
+18-12-2026 ---- INFO ----- Searching for phrase: python
+18-12-2026 ---- INFO ----- Entered text into the element: ('name', 'q')
+18-12-2026 ---- INFO ----- Verifying positive results
+18-12-2026 ---- INFO ----- 10 elements are displayed
+18-12-2026 ---- INFO ----- Search field contains the same python.
+18-12-2026 ---- INFO ----- The test is passed
+18-12-2026 ---- INFO ----- test_positive_case is finished
